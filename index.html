@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>HIIT FIT 1.0.0 · App review</title>
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<main>
+<h1>HIIT FIT 1.0.0 · App review</h1>
+<p>HIIT FIT operates a gym at Riera de la Salut 39, Sant Feliu de Llobregat, Barcelona province, Spain. We plan to open more gyms across Spain. Stripe processes payments for gym visits and memberships. Each class credit represents one visit. A booking reserves a physical training space at the gym for a specific time.</p>
+<p>The app supports Spanish and Catalan. These instructions use the Spanish interface. You can select “Español” on the sign-in screen.</p>
+<section id="recording">
+<h2>Membership purchase and booking demonstration</h2>
+<video controls playsinline preload="none" aria-label="HIIT FIT membership purchase and class booking">
+  <source src="assets/videos/google-payments-walkthrough.mp4" type="video/mp4">
+</video>
+</section>
+<h2>What the recording shows</h2>
+<p>The recording begins with the review account before it had a membership. Under “Perfil” &gt; “Ver planes”, we select a monthly plan and start month, enter a billing address (“Dirección de facturación”) for tax and invoicing purposes, and complete the purchase in Stripe’s sandbox.</p>
+<p>The class credit balance increases when the membership starts, decreases by one when we book a class, then increases again when we purchase a “Bono” (a standalone pack of class credits).</p>
+<p>Additionally, the recording highlights the Advance Payment option which allows users to pay the subsequent month in advance in order to be able to book for the upcoming month in advance (January 2027 in the recording).</p>
+<p>All purchases were safely made with a Stripe test card, already stored in the profile as an available payment method.</p>
+<h2>How to try a booking</h2>
+<p>The supplied account already has the active membership shown at the end of the recording. You can book a class without entering payment details.</p>
+<ol>
+  <li>Sign in and open “Perfil” &gt; “Clases” to check the remaining credits.</li>
+  <li>Open “Mi club”, select a future date in the paid month and tap “Reservar clase”. Choose an available class that costs one credit. Select an available “Carril” (a physical training space shown as a square on the class card) and tap “Confirmar reserva”.</li>
+  <li>On the same date, tap “Ver reservas” to confirm the booking. Return to “Perfil” to verify that the balance has decreased by one credit. “Mover reserva” lets you reschedule an eligible booking. “Cancelar reserva” shows whether cancelling will return the credit.</li>
+</ol>
+<h2>Gym memberships and payments</h2>
+<p>Monthly plans include 4, 8, 12, 16 or 20 gym visits. Unused monthly credits expire at the end of the month. Memberships renew automatically on the first of each month. The club charges a joining fee when a customer first joins or returns after at least 30 days without an active membership.</p>
+<p>Customers can buy “Bonos” of 1, 5 or 10 visits without a membership or as extra visits alongside a monthly plan. Each pack is valid for three months from purchase.</p>
+<p>“Pagar próximo mes” lets eligible members pay for the following month early so they can reserve training spaces before the renewal date. On the first of the prepaid month, members receive no duplicate credits and are not charged again for that month.</p>
+<p>“Programar cambio de tarifa” schedules a plan change for the first month the member has not yet paid for.</p>
+<p>From that screen, choose “Programar pausa o baja de mi suscripción” &gt; “Programar pausa” to keep a place at the gym during a temporary break. For one calendar month, the member pays a reduced fee (“Cuota de mantenimiento”) and receives one credit for a gym visit. The previous plan then resumes automatically at its then-current price without a new joining fee.</p>
+<p>In the same menu, “Programar baja” stops renewal after all paid months, including any prepaid month. “Reanudar plan” reverses a pending cancellation.</p>
+<p>Under “Ver detalles de Pago”, members can manage saved cards and open “Historial de pagos” to view invoices.</p>
+<p>“Virtual HIIT” is self-guided training inside the gym. Sessions covered by the unlimited plan and included events do not use class credits.</p>
+<p>Club terms, sections 1–5: <a href="https://hiitfit.es/es/termes-i-condicions">https://hiitfit.es/es/termes-i-condicions</a><br>Gym entry and lane rules: <a href="https://hiitfit.es/normativa-virtual-hiit">https://hiitfit.es/normativa-virtual-hiit</a><br>Self-guided sessions: <a href="https://hiitfit.es/termes-virtual-hiit">https://hiitfit.es/termes-virtual-hiit</a><br>Privacy: <a href="https://hiitfit.es/es/politica-de-privacitat">https://hiitfit.es/es/politica-de-privacitat</a></p>
+</main>
+</body>
+</html>

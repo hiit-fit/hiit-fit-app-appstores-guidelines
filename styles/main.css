@@ -1,0 +1,11 @@
+body { margin: 0; background: #f3f5f4; color: #17241f; font: 1rem/1.65 system-ui, sans-serif; }
+main { max-width: 46rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; }
+h1, h2 { line-height: 1.2; }
+h2 { margin-top: 2rem; }
+li + li { margin-top: .5rem; }
+a { color: #145a40; overflow-wrap: anywhere; }
+figure { margin: 0; }
+img, video { display: block; max-width: 100%; max-height: 36rem; }
+video { width: 100%; }
+#gallery { display: grid; gap: 1.5rem; }
+
